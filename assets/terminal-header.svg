@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 276" width="100%" role="img" aria-label="Balakumaran28 Retro Terminal Profile Header">
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.14"/>
+    </pattern>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .blink {
+        animation: cursor-blink 1.1s steps(2, start) infinite;
+      }
+      @keyframes cursor-blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .pulse-dot {
+        animation: dot-pulse 2.4s ease-in-out infinite;
+      }
+      @keyframes dot-pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .blink, .pulse-dot { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="1" y="1" width="838" height="274" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M1 11 C1 5.477 5.477 1 11 1 L829 1 C834.523 1 839 5.477 839 11 L839 34 L1 34 Z" fill="#161b22"/>
+  <line x1="1" y1="34" x2="839" y2="34" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Window Controls -->
+  <circle cx="22" cy="17.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="17.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="17.5" r="5.5" fill="#27c93f"/>
+  <text x="420" y="21.5" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">balakumaran@linux: ~/profile — zsh</text>
+
+  <!-- Subtle CRT Scanlines -->
+  <rect x="2" y="35" width="836" height="239" rx="0" fill="url(#scanlines)"/>
+
+  <!-- Command Prompt -->
+  <text x="24" y="62" class="mono" font-size="13.5">
+    <tspan fill="#39d353" font-weight="700">balakumaran@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">neofetch --profile</tspan>
+  </text>
+
+  <!-- Left Retro Terminal Box / ASCII Emblem -->
+  <g class="mono" font-size="12.5" fill="#39d353">
+    <text x="28" y="96" xml:space="preserve">  +-----------------+</text>
+    <text x="28" y="114" xml:space="preserve">  |  <tspan fill="#58a6ff">&gt;_</tspan>             |</text>
+    <text x="28" y="132" xml:space="preserve">  |                 |</text>
+    <text x="28" y="150" xml:space="preserve">  |   <tspan fill="#e6edf3" font-weight="700">BALAKUMARAN</tspan>   |</text>
+    <text x="28" y="168" xml:space="preserve">  |     <tspan fill="#8b949e">[dev@28]</tspan>    |</text>
+    <text x="28" y="186" xml:space="preserve">  +-----------------+</text>
+    <text x="28" y="204" xml:space="preserve" fill="#8b949e">     _[=========]_</text>
+    <text x="28" y="222" xml:space="preserve" fill="#8b949e">    /:::::::::::/|</text>
+  </g>
+
+  <!-- Right Neofetch System Info -->
+  <g class="mono" font-size="13">
+    <text x="255" y="96">
+      <tspan fill="#39d353" font-weight="700">balakumaran28</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#58a6ff" font-weight="700">github</tspan>
+    </text>
+    <text x="255" y="113" fill="#30363d">─────────────────────────</text>
+
+    <text x="255" y="134">
+      <tspan fill="#39d353" font-weight="700">focus   </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#e6edf3">Backend · Systems · AI/ML · Security</tspan>
+    </text>
+    <text x="255" y="155">
+      <tspan fill="#39d353" font-weight="700">stack   </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#e6edf3">Java · Python · Kotlin · JS/TS · SQL</tspan>
+    </text>
+    <text x="255" y="176">
+      <tspan fill="#39d353" font-weight="700">loop    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#e6edf3">build -&gt; break -&gt; debug -&gt; improve</tspan>
+    </text>
+    <text x="255" y="197">
+      <tspan fill="#39d353" font-weight="700">shell   </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#e6edf3">Linux · Git · VS Code</tspan>
+    </text>
+    <text x="255" y="218">
+      <tspan fill="#39d353" font-weight="700">status  </tspan><tspan fill="#8b949e">: </tspan>
+      <tspan fill="#39d353" class="pulse-dot">●</tspan>
+      <tspan fill="#e6edf3"> online — building &amp; experimenting</tspan>
+    </text>
+  </g>
+
+  <!-- Neofetch Color Palette Swatches -->
+  <g transform="translate(255, 236)">
+    <rect x="0" y="0" width="22" height="12" rx="2" fill="#21262d"/>
+    <rect x="26" y="0" width="22" height="12" rx="2" fill="#ff5f56"/>
+    <rect x="52" y="0" width="22" height="12" rx="2" fill="#39d353"/>
+    <rect x="78" y="0" width="22" height="12" rx="2" fill="#ffbd2e"/>
+    <rect x="104" y="0" width="22" height="12" rx="2" fill="#58a6ff"/>
+    <rect x="130" y="0" width="22" height="12" rx="2" fill="#bc8cff"/>
+    <rect x="156" y="0" width="22" height="12" rx="2" fill="#e6edf3"/>
+  </g>
+
+  <!-- Bottom Prompt with Blinking Cursor -->
+  <text x="24" y="254" class="mono" font-size="13">
+    <tspan fill="#39d353" font-weight="700">balakumaran@github</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#39d353" class="blink">█</tspan>
+  </text>
+</svg>
