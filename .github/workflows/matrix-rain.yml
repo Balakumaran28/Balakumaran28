@@ -20,11 +20,16 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Generate Matrix SVGs
-        uses: N1k0droid/matrix-svg-contrib@v1.0.0
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          user_name: ${{ github.repository_owner }}
+          node-version: 22
+
+      - name: Generate Matrix V2 SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/generate-matrix-svg.mjs
 
       - name: Deploy SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
