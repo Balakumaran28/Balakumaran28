@@ -2,7 +2,7 @@
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./output.gif">
     <source media="(prefers-color-scheme: light)" srcset="./output.gif">
-    <img alt="GIFOS" src="output.gif">
+    <img alt="GIFOS" src="output.gif" width="100%">
 </picture>
 
 <!-- <details>

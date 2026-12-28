@@ -12,7 +12,7 @@ FONT_FILE_MONA = "./fonts/Inversionz.otf"
 
 
 def main():
-    t = gifos.Terminal(750, 500, 15, 15, FONT_FILE_BITMAP, 15)
+    t = gifos.Terminal(840, 500, 15, 15, FONT_FILE_BITMAP, 15)
 
     t.gen_text("", 1, count=20)
     t.toggle_show_cursor(False)
@@ -142,7 +142,7 @@ def main():
 
     t.set_font(FONT_FILE_BITMAP)
     t.toggle_show_cursor(True)
-    t.gen_text(user_details_lines, 2, 35, count=5, contin=True)
+    t.gen_text(user_details_lines, 2, 33, count=5, contin=True)
     t.gen_prompt(t.curr_row)
     t.gen_typing_text(
         "\x1b[92m# Build -> Break -> Debug -> Improve. Thanks for stopping by!",
@@ -156,7 +156,7 @@ def main():
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./output.gif">
     <source media="(prefers-color-scheme: light)" srcset="./output.gif">
-    <img alt="GIFOS" src="output.gif">
+    <img alt="GIFOS" src="output.gif" width="100%">
 </picture>
 
 <!-- <details>
