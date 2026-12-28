@@ -208,6 +208,18 @@ def main():
   </table>
 </div>
 
+---
+
+### `~$ ./matrix-contrib.sh`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Balakumaran28/Balakumaran28/output/matrix-rain-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Balakumaran28/Balakumaran28/output/matrix-rain-v2-light.svg">
+    <img alt="Matrix Rain Contribution Graph V2" src="https://raw.githubusercontent.com/Balakumaran28/Balakumaran28/output/matrix-rain-v2-dark.svg" width="100%">
+  </picture>
+</div>
+
 <!-- Image deletion URL: NONE -->"""
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme_file_content)
