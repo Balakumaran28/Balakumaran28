@@ -1,5 +1,8 @@
+import os
 from datetime import datetime
 from zoneinfo import ZoneInfo
+
+os.environ.setdefault("GIFOS_GENERAL_USER_NAME", "Balakumaran28")
 
 import gifos
 
@@ -149,14 +152,12 @@ def main():
     t.gen_text("", t.curr_row, count=120, contin=True)
 
     t.gen_gif()
-    readme_file_content = rf"""<div align="justify">
+    readme_file_content = """<div align="justify">
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./output.gif">
     <source media="(prefers-color-scheme: light)" srcset="./output.gif">
     <img alt="GIFOS" src="output.gif">
 </picture>
-
-<sub><i>Generated automatically using [x0rzavi/github-readme-terminal](https://github.com/x0rzavi/github-readme-terminal) on {time_now}</i></sub>
 
 <!-- <details>
 <summary>More details</summary>
