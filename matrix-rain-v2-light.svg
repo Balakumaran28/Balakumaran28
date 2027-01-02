@@ -1,0 +1,458 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 882 146" width="882" height="146">
+  <desc>Matrix Rain Contribution Graph V2 (contributed days animated)</desc>
+  <style>
+    
+    :root {
+      --bg: #ffffff;
+      --ce: #ebedf0;
+      --cb: #e1e4e8;
+      --flash-phosphor: #00802b;
+      --c1: #9be9a8;
+      --c2: #40c463;
+      --c3: #30a14e;
+      --c4: #216e39;
+      --legend-color: #24292e;
+    }
+
+    rect.cell {
+      shape-rendering: geometricPrecision;
+      stroke-width: 1px;
+      stroke: var(--cb);
+      fill: var(--ce);
+      width: 12px;
+      height: 12px;
+      rx: 2px;
+      ry: 2px;
+    }
+
+    .legend-text {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 9px;
+      font-weight: 700;
+      fill: var(--legend-color);
+      letter-spacing: 0.3px;
+    }
+
+    @keyframes matrixContrib1 {
+      0%, 100% { fill: var(--c1); filter: none; }
+      18% { fill: var(--flash-phosphor); filter: drop-shadow(0 0 2px var(--flash-phosphor)); }
+      48% { fill: var(--c1); filter: none; }
+    }
+    @keyframes matrixContrib2 {
+      0%, 100% { fill: var(--c2); filter: none; }
+      18% { fill: var(--flash-phosphor); filter: drop-shadow(0 0 3px var(--flash-phosphor)); }
+      48% { fill: var(--c2); filter: none; }
+    }
+    @keyframes matrixContrib3 {
+      0%, 100% { fill: var(--c3); filter: none; }
+      18% { fill: var(--flash-phosphor); filter: drop-shadow(0 0 4px var(--flash-phosphor)); }
+      48% { fill: var(--c3); filter: none; }
+    }
+    @keyframes matrixContrib4 {
+      0%, 100% { fill: var(--c4); filter: drop-shadow(0 0 1px var(--c4)); }
+      18% { fill: var(--flash-phosphor); filter: drop-shadow(0 0 5px var(--flash-phosphor)); }
+      48% { fill: var(--c4); filter: drop-shadow(0 0 1px var(--c4)); }
+    }
+
+    .contrib-1 { fill: var(--c1); animation-name: matrixContrib1; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+    .contrib-2 { fill: var(--c2); animation-name: matrixContrib2; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+    .contrib-3 { fill: var(--c3); animation-name: matrixContrib3; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+    .contrib-4 { fill: var(--c4); animation-name: matrixContrib4; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+  
+  </style>
+  <rect x="-8" y="-8" width="882" height="146" fill="var(--bg)" rx="6" />
+  <g class="legends"><text class="legend-text" x="20" y="12">Dec</text>
+    <text class="legend-text" x="36" y="12">Jan</text>
+    <text class="legend-text" x="100" y="12">Feb</text>
+    <text class="legend-text" x="164" y="12">Mar</text>
+    <text class="legend-text" x="244" y="12">Apr</text>
+    <text class="legend-text" x="308" y="12">May</text>
+    <text class="legend-text" x="388" y="12">Jun</text>
+    <text class="legend-text" x="452" y="12">Jul</text>
+    <text class="legend-text" x="516" y="12">Aug</text>
+    <text class="legend-text" x="596" y="12">Sep</text>
+    <text class="legend-text" x="660" y="12">Oct</text>
+    <text class="legend-text" x="724" y="12">Nov</text>
+    <text class="legend-text" x="804" y="12">Dec</text>
+    <text class="legend-text" x="4" y="29">S</text>
+    <text class="legend-text" x="4" y="45">M</text>
+    <text class="legend-text" x="4" y="61">T</text>
+    <text class="legend-text" x="4" y="77">W</text>
+    <text class="legend-text" x="4" y="93">T</text>
+    <text class="legend-text" x="4" y="109">F</text>
+    <text class="legend-text" x="4" y="125">S</text>
+  </g>
+  <g class="cells">
+    <rect class="cell" x="20" y="20" />
+    <rect class="cell" x="20" y="36" />
+    <rect class="cell" x="20" y="52" />
+    <rect class="cell" x="20" y="68" />
+    <rect class="cell" x="20" y="84" />
+    <rect class="cell contrib-2" x="20" y="100" style="animation-duration: 5.34s; animation-delay: 5.48s;" />
+    <rect class="cell contrib-4" x="20" y="116" style="animation-duration: 5.34s; animation-delay: 5.83s;" />
+    <rect class="cell" x="36" y="20" />
+    <rect class="cell" x="36" y="36" />
+    <rect class="cell" x="36" y="52" />
+    <rect class="cell" x="36" y="68" />
+    <rect class="cell" x="36" y="84" />
+    <rect class="cell" x="36" y="100" />
+    <rect class="cell" x="36" y="116" />
+    <rect class="cell contrib-4" x="52" y="20" style="animation-duration: 4.65s; animation-delay: 3.10s;" />
+    <rect class="cell" x="52" y="36" />
+    <rect class="cell" x="52" y="52" />
+    <rect class="cell" x="52" y="68" />
+    <rect class="cell" x="52" y="84" />
+    <rect class="cell" x="52" y="100" />
+    <rect class="cell" x="52" y="116" />
+    <rect class="cell" x="68" y="20" />
+    <rect class="cell" x="68" y="36" />
+    <rect class="cell" x="68" y="52" />
+    <rect class="cell" x="68" y="68" />
+    <rect class="cell contrib-1" x="68" y="84" style="animation-duration: 4.16s; animation-delay: 3.25s;" />
+    <rect class="cell" x="68" y="100" />
+    <rect class="cell" x="68" y="116" />
+    <rect class="cell" x="84" y="20" />
+    <rect class="cell" x="84" y="36" />
+    <rect class="cell" x="84" y="52" />
+    <rect class="cell" x="84" y="68" />
+    <rect class="cell" x="84" y="84" />
+    <rect class="cell" x="84" y="100" />
+    <rect class="cell" x="84" y="116" />
+    <rect class="cell" x="100" y="20" />
+    <rect class="cell" x="100" y="36" />
+    <rect class="cell" x="100" y="52" />
+    <rect class="cell" x="100" y="68" />
+    <rect class="cell" x="100" y="84" />
+    <rect class="cell" x="100" y="100" />
+    <rect class="cell" x="100" y="116" />
+    <rect class="cell" x="116" y="20" />
+    <rect class="cell" x="116" y="36" />
+    <rect class="cell" x="116" y="52" />
+    <rect class="cell" x="116" y="68" />
+    <rect class="cell" x="116" y="84" />
+    <rect class="cell" x="116" y="100" />
+    <rect class="cell" x="116" y="116" />
+    <rect class="cell" x="132" y="20" />
+    <rect class="cell" x="132" y="36" />
+    <rect class="cell" x="132" y="52" />
+    <rect class="cell" x="132" y="68" />
+    <rect class="cell" x="132" y="84" />
+    <rect class="cell" x="132" y="100" />
+    <rect class="cell" x="132" y="116" />
+    <rect class="cell" x="148" y="20" />
+    <rect class="cell" x="148" y="36" />
+    <rect class="cell" x="148" y="52" />
+    <rect class="cell" x="148" y="68" />
+    <rect class="cell" x="148" y="84" />
+    <rect class="cell" x="148" y="100" />
+    <rect class="cell" x="148" y="116" />
+    <rect class="cell" x="164" y="20" />
+    <rect class="cell" x="164" y="36" />
+    <rect class="cell" x="164" y="52" />
+    <rect class="cell" x="164" y="68" />
+    <rect class="cell" x="164" y="84" />
+    <rect class="cell" x="164" y="100" />
+    <rect class="cell" x="164" y="116" />
+    <rect class="cell" x="180" y="20" />
+    <rect class="cell" x="180" y="36" />
+    <rect class="cell" x="180" y="52" />
+    <rect class="cell" x="180" y="68" />
+    <rect class="cell" x="180" y="84" />
+    <rect class="cell" x="180" y="100" />
+    <rect class="cell" x="180" y="116" />
+    <rect class="cell" x="196" y="20" />
+    <rect class="cell" x="196" y="36" />
+    <rect class="cell" x="196" y="52" />
+    <rect class="cell" x="196" y="68" />
+    <rect class="cell" x="196" y="84" />
+    <rect class="cell" x="196" y="100" />
+    <rect class="cell" x="196" y="116" />
+    <rect class="cell" x="212" y="20" />
+    <rect class="cell" x="212" y="36" />
+    <rect class="cell" x="212" y="52" />
+    <rect class="cell" x="212" y="68" />
+    <rect class="cell" x="212" y="84" />
+    <rect class="cell" x="212" y="100" />
+    <rect class="cell" x="212" y="116" />
+    <rect class="cell" x="228" y="20" />
+    <rect class="cell" x="228" y="36" />
+    <rect class="cell" x="228" y="52" />
+    <rect class="cell" x="228" y="68" />
+    <rect class="cell" x="228" y="84" />
+    <rect class="cell" x="228" y="100" />
+    <rect class="cell" x="228" y="116" />
+    <rect class="cell" x="244" y="20" />
+    <rect class="cell" x="244" y="36" />
+    <rect class="cell" x="244" y="52" />
+    <rect class="cell" x="244" y="68" />
+    <rect class="cell" x="244" y="84" />
+    <rect class="cell" x="244" y="100" />
+    <rect class="cell" x="244" y="116" />
+    <rect class="cell" x="260" y="20" />
+    <rect class="cell" x="260" y="36" />
+    <rect class="cell" x="260" y="52" />
+    <rect class="cell" x="260" y="68" />
+    <rect class="cell" x="260" y="84" />
+    <rect class="cell" x="260" y="100" />
+    <rect class="cell" x="260" y="116" />
+    <rect class="cell" x="276" y="20" />
+    <rect class="cell" x="276" y="36" />
+    <rect class="cell" x="276" y="52" />
+    <rect class="cell" x="276" y="68" />
+    <rect class="cell" x="276" y="84" />
+    <rect class="cell" x="276" y="100" />
+    <rect class="cell" x="276" y="116" />
+    <rect class="cell" x="292" y="20" />
+    <rect class="cell" x="292" y="36" />
+    <rect class="cell" x="292" y="52" />
+    <rect class="cell" x="292" y="68" />
+    <rect class="cell" x="292" y="84" />
+    <rect class="cell" x="292" y="100" />
+    <rect class="cell" x="292" y="116" />
+    <rect class="cell" x="308" y="20" />
+    <rect class="cell" x="308" y="36" />
+    <rect class="cell" x="308" y="52" />
+    <rect class="cell" x="308" y="68" />
+    <rect class="cell" x="308" y="84" />
+    <rect class="cell" x="308" y="100" />
+    <rect class="cell" x="308" y="116" />
+    <rect class="cell" x="324" y="20" />
+    <rect class="cell" x="324" y="36" />
+    <rect class="cell" x="324" y="52" />
+    <rect class="cell" x="324" y="68" />
+    <rect class="cell" x="324" y="84" />
+    <rect class="cell" x="324" y="100" />
+    <rect class="cell" x="324" y="116" />
+    <rect class="cell" x="340" y="20" />
+    <rect class="cell" x="340" y="36" />
+    <rect class="cell" x="340" y="52" />
+    <rect class="cell" x="340" y="68" />
+    <rect class="cell" x="340" y="84" />
+    <rect class="cell" x="340" y="100" />
+    <rect class="cell" x="340" y="116" />
+    <rect class="cell" x="356" y="20" />
+    <rect class="cell" x="356" y="36" />
+    <rect class="cell" x="356" y="52" />
+    <rect class="cell" x="356" y="68" />
+    <rect class="cell" x="356" y="84" />
+    <rect class="cell" x="356" y="100" />
+    <rect class="cell" x="356" y="116" />
+    <rect class="cell" x="372" y="20" />
+    <rect class="cell" x="372" y="36" />
+    <rect class="cell" x="372" y="52" />
+    <rect class="cell" x="372" y="68" />
+    <rect class="cell" x="372" y="84" />
+    <rect class="cell" x="372" y="100" />
+    <rect class="cell" x="372" y="116" />
+    <rect class="cell" x="388" y="20" />
+    <rect class="cell" x="388" y="36" />
+    <rect class="cell" x="388" y="52" />
+    <rect class="cell" x="388" y="68" />
+    <rect class="cell" x="388" y="84" />
+    <rect class="cell" x="388" y="100" />
+    <rect class="cell" x="388" y="116" />
+    <rect class="cell" x="404" y="20" />
+    <rect class="cell" x="404" y="36" />
+    <rect class="cell" x="404" y="52" />
+    <rect class="cell" x="404" y="68" />
+    <rect class="cell" x="404" y="84" />
+    <rect class="cell" x="404" y="100" />
+    <rect class="cell" x="404" y="116" />
+    <rect class="cell" x="420" y="20" />
+    <rect class="cell" x="420" y="36" />
+    <rect class="cell" x="420" y="52" />
+    <rect class="cell" x="420" y="68" />
+    <rect class="cell" x="420" y="84" />
+    <rect class="cell" x="420" y="100" />
+    <rect class="cell" x="420" y="116" />
+    <rect class="cell" x="436" y="20" />
+    <rect class="cell" x="436" y="36" />
+    <rect class="cell" x="436" y="52" />
+    <rect class="cell" x="436" y="68" />
+    <rect class="cell" x="436" y="84" />
+    <rect class="cell" x="436" y="100" />
+    <rect class="cell" x="436" y="116" />
+    <rect class="cell contrib-1" x="452" y="20" style="animation-duration: 5.78s; animation-delay: 1.86s;" />
+    <rect class="cell" x="452" y="36" />
+    <rect class="cell" x="452" y="52" />
+    <rect class="cell" x="452" y="68" />
+    <rect class="cell contrib-1" x="452" y="84" style="animation-duration: 5.78s; animation-delay: 3.34s;" />
+    <rect class="cell" x="452" y="100" />
+    <rect class="cell" x="452" y="116" />
+    <rect class="cell" x="468" y="20" />
+    <rect class="cell contrib-2" x="468" y="36" style="animation-duration: 4.43s; animation-delay: 1.80s;" />
+    <rect class="cell" x="468" y="52" />
+    <rect class="cell" x="468" y="68" />
+    <rect class="cell" x="468" y="84" />
+    <rect class="cell" x="468" y="100" />
+    <rect class="cell" x="468" y="116" />
+    <rect class="cell" x="484" y="20" />
+    <rect class="cell" x="484" y="36" />
+    <rect class="cell" x="484" y="52" />
+    <rect class="cell contrib-2" x="484" y="68" style="animation-duration: 5.69s; animation-delay: 1.90s;" />
+    <rect class="cell" x="484" y="84" />
+    <rect class="cell" x="484" y="100" />
+    <rect class="cell" x="484" y="116" />
+    <rect class="cell" x="500" y="20" />
+    <rect class="cell" x="500" y="36" />
+    <rect class="cell" x="500" y="52" />
+    <rect class="cell" x="500" y="68" />
+    <rect class="cell" x="500" y="84" />
+    <rect class="cell contrib-1" x="500" y="100" style="animation-duration: 5.56s; animation-delay: 3.09s;" />
+    <rect class="cell" x="500" y="116" />
+    <rect class="cell" x="516" y="20" />
+    <rect class="cell" x="516" y="36" />
+    <rect class="cell" x="516" y="52" />
+    <rect class="cell" x="516" y="68" />
+    <rect class="cell" x="516" y="84" />
+    <rect class="cell" x="516" y="100" />
+    <rect class="cell" x="516" y="116" />
+    <rect class="cell" x="532" y="20" />
+    <rect class="cell" x="532" y="36" />
+    <rect class="cell contrib-1" x="532" y="52" style="animation-duration: 5.35s; animation-delay: 1.00s;" />
+    <rect class="cell" x="532" y="68" />
+    <rect class="cell" x="532" y="84" />
+    <rect class="cell contrib-2" x="532" y="100" style="animation-duration: 5.35s; animation-delay: 2.03s;" />
+    <rect class="cell" x="532" y="116" />
+    <rect class="cell" x="548" y="20" />
+    <rect class="cell" x="548" y="36" />
+    <rect class="cell contrib-2" x="548" y="52" style="animation-duration: 4.16s; animation-delay: 4.21s;" />
+    <rect class="cell" x="548" y="68" />
+    <rect class="cell" x="548" y="84" />
+    <rect class="cell contrib-1" x="548" y="100" style="animation-duration: 4.16s; animation-delay: 5.01s;" />
+    <rect class="cell" x="548" y="116" />
+    <rect class="cell" x="564" y="20" />
+    <rect class="cell" x="564" y="36" />
+    <rect class="cell" x="564" y="52" />
+    <rect class="cell" x="564" y="68" />
+    <rect class="cell" x="564" y="84" />
+    <rect class="cell" x="564" y="100" />
+    <rect class="cell" x="564" y="116" />
+    <rect class="cell" x="580" y="20" />
+    <rect class="cell" x="580" y="36" />
+    <rect class="cell" x="580" y="52" />
+    <rect class="cell" x="580" y="68" />
+    <rect class="cell" x="580" y="84" />
+    <rect class="cell" x="580" y="100" />
+    <rect class="cell" x="580" y="116" />
+    <rect class="cell" x="596" y="20" />
+    <rect class="cell" x="596" y="36" />
+    <rect class="cell" x="596" y="52" />
+    <rect class="cell" x="596" y="68" />
+    <rect class="cell contrib-2" x="596" y="84" style="animation-duration: 4.41s; animation-delay: 3.57s;" />
+    <rect class="cell" x="596" y="100" />
+    <rect class="cell" x="596" y="116" />
+    <rect class="cell" x="612" y="20" />
+    <rect class="cell" x="612" y="36" />
+    <rect class="cell" x="612" y="52" />
+    <rect class="cell" x="612" y="68" />
+    <rect class="cell" x="612" y="84" />
+    <rect class="cell contrib-1" x="612" y="100" style="animation-duration: 5.74s; animation-delay: 5.73s;" />
+    <rect class="cell contrib-1" x="612" y="116" style="animation-duration: 5.74s; animation-delay: 6.10s;" />
+    <rect class="cell" x="628" y="20" />
+    <rect class="cell" x="628" y="36" />
+    <rect class="cell" x="628" y="52" />
+    <rect class="cell" x="628" y="68" />
+    <rect class="cell" x="628" y="84" />
+    <rect class="cell" x="628" y="100" />
+    <rect class="cell" x="628" y="116" />
+    <rect class="cell" x="644" y="20" />
+    <rect class="cell" x="644" y="36" />
+    <rect class="cell" x="644" y="52" />
+    <rect class="cell" x="644" y="68" />
+    <rect class="cell" x="644" y="84" />
+    <rect class="cell" x="644" y="100" />
+    <rect class="cell" x="644" y="116" />
+    <rect class="cell" x="660" y="20" />
+    <rect class="cell" x="660" y="36" />
+    <rect class="cell" x="660" y="52" />
+    <rect class="cell" x="660" y="68" />
+    <rect class="cell" x="660" y="84" />
+    <rect class="cell" x="660" y="100" />
+    <rect class="cell" x="660" y="116" />
+    <rect class="cell" x="676" y="20" />
+    <rect class="cell" x="676" y="36" />
+    <rect class="cell" x="676" y="52" />
+    <rect class="cell" x="676" y="68" />
+    <rect class="cell" x="676" y="84" />
+    <rect class="cell" x="676" y="100" />
+    <rect class="cell" x="676" y="116" />
+    <rect class="cell" x="692" y="20" />
+    <rect class="cell" x="692" y="36" />
+    <rect class="cell" x="692" y="52" />
+    <rect class="cell" x="692" y="68" />
+    <rect class="cell" x="692" y="84" />
+    <rect class="cell contrib-1" x="692" y="100" style="animation-duration: 5.21s; animation-delay: 3.37s;" />
+    <rect class="cell contrib-1" x="692" y="116" style="animation-duration: 5.21s; animation-delay: 3.71s;" />
+    <rect class="cell contrib-1" x="708" y="20" style="animation-duration: 3.90s; animation-delay: 4.21s;" />
+    <rect class="cell contrib-1" x="708" y="36" style="animation-duration: 3.90s; animation-delay: 4.46s;" />
+    <rect class="cell contrib-1" x="708" y="52" style="animation-duration: 3.90s; animation-delay: 4.71s;" />
+    <rect class="cell contrib-1" x="708" y="68" style="animation-duration: 3.90s; animation-delay: 4.96s;" />
+    <rect class="cell contrib-1" x="708" y="84" style="animation-duration: 3.90s; animation-delay: 5.21s;" />
+    <rect class="cell contrib-1" x="708" y="100" style="animation-duration: 3.90s; animation-delay: 5.46s;" />
+    <rect class="cell contrib-1" x="708" y="116" style="animation-duration: 3.90s; animation-delay: 5.71s;" />
+    <rect class="cell contrib-2" x="724" y="20" style="animation-duration: 4.72s; animation-delay: 1.97s;" />
+    <rect class="cell contrib-1" x="724" y="36" style="animation-duration: 4.72s; animation-delay: 2.27s;" />
+    <rect class="cell contrib-1" x="724" y="52" style="animation-duration: 4.72s; animation-delay: 2.57s;" />
+    <rect class="cell contrib-1" x="724" y="68" style="animation-duration: 4.72s; animation-delay: 2.88s;" />
+    <rect class="cell" x="724" y="84" />
+    <rect class="cell contrib-1" x="724" y="100" style="animation-duration: 4.72s; animation-delay: 3.48s;" />
+    <rect class="cell contrib-2" x="724" y="116" style="animation-duration: 4.72s; animation-delay: 3.79s;" />
+    <rect class="cell contrib-1" x="740" y="20" style="animation-duration: 5.02s; animation-delay: 1.29s;" />
+    <rect class="cell contrib-1" x="740" y="36" style="animation-duration: 5.02s; animation-delay: 1.61s;" />
+    <rect class="cell contrib-1" x="740" y="52" style="animation-duration: 5.02s; animation-delay: 1.94s;" />
+    <rect class="cell contrib-1" x="740" y="68" style="animation-duration: 5.02s; animation-delay: 2.26s;" />
+    <rect class="cell contrib-1" x="740" y="84" style="animation-duration: 5.02s; animation-delay: 2.58s;" />
+    <rect class="cell contrib-1" x="740" y="100" style="animation-duration: 5.02s; animation-delay: 2.91s;" />
+    <rect class="cell contrib-1" x="740" y="116" style="animation-duration: 5.02s; animation-delay: 3.23s;" />
+    <rect class="cell contrib-1" x="756" y="20" style="animation-duration: 4.87s; animation-delay: 4.18s;" />
+    <rect class="cell contrib-1" x="756" y="36" style="animation-duration: 4.87s; animation-delay: 4.50s;" />
+    <rect class="cell contrib-1" x="756" y="52" style="animation-duration: 4.87s; animation-delay: 4.81s;" />
+    <rect class="cell contrib-1" x="756" y="68" style="animation-duration: 4.87s; animation-delay: 5.12s;" />
+    <rect class="cell contrib-1" x="756" y="84" style="animation-duration: 4.87s; animation-delay: 5.44s;" />
+    <rect class="cell contrib-1" x="756" y="100" style="animation-duration: 4.87s; animation-delay: 5.75s;" />
+    <rect class="cell contrib-1" x="756" y="116" style="animation-duration: 4.87s; animation-delay: 6.06s;" />
+    <rect class="cell contrib-1" x="772" y="20" style="animation-duration: 4.25s; animation-delay: 1.46s;" />
+    <rect class="cell contrib-1" x="772" y="36" style="animation-duration: 4.25s; animation-delay: 1.73s;" />
+    <rect class="cell contrib-1" x="772" y="52" style="animation-duration: 4.25s; animation-delay: 2.00s;" />
+    <rect class="cell contrib-1" x="772" y="68" style="animation-duration: 4.25s; animation-delay: 2.28s;" />
+    <rect class="cell contrib-1" x="772" y="84" style="animation-duration: 4.25s; animation-delay: 2.55s;" />
+    <rect class="cell contrib-1" x="772" y="100" style="animation-duration: 4.25s; animation-delay: 2.82s;" />
+    <rect class="cell contrib-2" x="772" y="116" style="animation-duration: 4.25s; animation-delay: 3.10s;" />
+    <rect class="cell contrib-4" x="788" y="20" style="animation-duration: 5.46s; animation-delay: 4.57s;" />
+    <rect class="cell contrib-3" x="788" y="36" style="animation-duration: 5.46s; animation-delay: 4.92s;" />
+    <rect class="cell contrib-2" x="788" y="52" style="animation-duration: 5.46s; animation-delay: 5.27s;" />
+    <rect class="cell contrib-4" x="788" y="68" style="animation-duration: 5.46s; animation-delay: 5.63s;" />
+    <rect class="cell contrib-3" x="788" y="84" style="animation-duration: 5.46s; animation-delay: 5.98s;" />
+    <rect class="cell" x="788" y="100" />
+    <rect class="cell contrib-1" x="788" y="116" style="animation-duration: 5.46s; animation-delay: 6.68s;" />
+    <rect class="cell contrib-1" x="804" y="20" style="animation-duration: 4.74s; animation-delay: 2.96s;" />
+    <rect class="cell contrib-1" x="804" y="36" style="animation-duration: 4.74s; animation-delay: 3.27s;" />
+    <rect class="cell contrib-1" x="804" y="52" style="animation-duration: 4.74s; animation-delay: 3.57s;" />
+    <rect class="cell contrib-1" x="804" y="68" style="animation-duration: 4.74s; animation-delay: 3.88s;" />
+    <rect class="cell contrib-1" x="804" y="84" style="animation-duration: 4.74s; animation-delay: 4.18s;" />
+    <rect class="cell contrib-1" x="804" y="100" style="animation-duration: 4.74s; animation-delay: 4.49s;" />
+    <rect class="cell contrib-1" x="804" y="116" style="animation-duration: 4.74s; animation-delay: 4.79s;" />
+    <rect class="cell contrib-3" x="820" y="20" style="animation-duration: 5.24s; animation-delay: 1.93s;" />
+    <rect class="cell contrib-4" x="820" y="36" style="animation-duration: 5.24s; animation-delay: 2.27s;" />
+    <rect class="cell contrib-4" x="820" y="52" style="animation-duration: 5.24s; animation-delay: 2.61s;" />
+    <rect class="cell contrib-4" x="820" y="68" style="animation-duration: 5.24s; animation-delay: 2.94s;" />
+    <rect class="cell contrib-1" x="820" y="84" style="animation-duration: 5.24s; animation-delay: 3.28s;" />
+    <rect class="cell contrib-1" x="820" y="100" style="animation-duration: 5.24s; animation-delay: 3.62s;" />
+    <rect class="cell contrib-1" x="820" y="116" style="animation-duration: 5.24s; animation-delay: 3.96s;" />
+    <rect class="cell contrib-2" x="836" y="20" style="animation-duration: 4.36s; animation-delay: 3.19s;" />
+    <rect class="cell contrib-2" x="836" y="36" style="animation-duration: 4.36s; animation-delay: 3.47s;" />
+    <rect class="cell contrib-1" x="836" y="52" style="animation-duration: 4.36s; animation-delay: 3.75s;" />
+    <rect class="cell contrib-1" x="836" y="68" style="animation-duration: 4.36s; animation-delay: 4.03s;" />
+    <rect class="cell contrib-1" x="836" y="84" style="animation-duration: 4.36s; animation-delay: 4.31s;" />
+    <rect class="cell contrib-1" x="836" y="100" style="animation-duration: 4.36s; animation-delay: 4.59s;" />
+    <rect class="cell contrib-1" x="836" y="116" style="animation-duration: 4.36s; animation-delay: 4.87s;" />
+    <rect class="cell contrib-1" x="852" y="20" style="animation-duration: 4.61s; animation-delay: 0.86s;" />
+    <rect class="cell contrib-4" x="852" y="36" style="animation-duration: 4.61s; animation-delay: 1.15s;" />
+    <rect class="cell contrib-1" x="852" y="52" style="animation-duration: 4.61s; animation-delay: 1.45s;" />
+    <rect class="cell contrib-1" x="852" y="68" style="animation-duration: 4.61s; animation-delay: 1.75s;" />
+    <rect class="cell contrib-1" x="852" y="84" style="animation-duration: 4.61s; animation-delay: 2.04s;" />
+    <rect class="cell contrib-1" x="852" y="100" style="animation-duration: 4.61s; animation-delay: 2.34s;" />
+    <rect class="cell contrib-1" x="852" y="116" style="animation-duration: 4.61s; animation-delay: 2.63s;" />
+  </g>
+</svg>
